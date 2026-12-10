@@ -113,8 +113,8 @@ export const guides = [
   {
     slug: 'what-is-erp-integration',
     title: 'What is an ERP integration, and does your business need one?',
-    seoTitle: 'What Is an ERP Integration? A Plain Guide | Davao Byte',
-    description: 'ERP integration explained in plain words: what it is, signs you need it, what can connect, how it works and what to prepare.',
+    seoTitle: 'What Is ERP Integration? Meaning and Examples | Davao Byte',
+    description: 'ERP integration connects your ERP to your website, store or other software, so orders, stock and records update by themselves. Simple examples inside.',
     ogHeadline: 'What is an ERP integration?',
     summary: 'ERP, API and automation explained simply, with the signs that your business is ready for it.',
     mins: 6,
@@ -158,7 +158,7 @@ export const guides = [
         'What you want to happen automatically.',
       ] },
       { h2: 'What changes the cost?' },
-      { p: 'The price depends on how many systems are connected, how much information moves between them and whether your software already offers a connection. We give a written quote after a free call. See the Integrations and Automation service for what is included.' },
+      { p: 'The price depends on how many systems are connected, how much information moves between them and whether your software already offers a connection. We give a written quote after a free call. See the <a href="/services/api-erp-integration-and-automation/">Integrations and Automation service</a> for what is included.' },
       { cta: { text: 'Tell us which systems you use and what your team retypes. We will tell you honestly whether an integration is worth it.', href: '/contact/#book', label: 'Book a free call' } },
     ],
     faq: [

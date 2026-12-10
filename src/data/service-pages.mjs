@@ -226,8 +226,8 @@ export const servicePages = {
   },
   seo: {
     slug: 'seo-and-google-setup',
-    seoTitle: 'SEO & Google Setup for Your Website | Davao Byte',
-    metaDesc: 'On-page SEO, schema markup, fast loading and accessibility checks so Google and every visitor can understand and use your website.',
+    seoTitle: 'SEO Services in Davao City: Get Found on Google | Davao Byte',
+    metaDesc: 'SEO and Google setup for Davao City businesses: clear page titles, Google Business Profile help, fast mobile pages and a plain to-do list. Book a free call.',
     ogHeadline: 'Make it easy for Google to find you.',
     h1: 'SEO and Google setup <span class="accent">so the right people find you</span>',
     lead: 'Google can only show what it understands. We set up every page so search engines and visitors can tell what you offer, where you are and how to contact you.',
